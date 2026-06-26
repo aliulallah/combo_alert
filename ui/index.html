@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Sunucu Duyurusu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <script src="nui://game/ui/jquery.js" type="text/javascript"></script>
+    <script src="main.js"></script>
+</head>
+<body style="background: transparent; display: block; overflow: hidden; margin: 0; padding: 0;">
+
+    <div id="announcement-container" style="display: none;">
+        <div class="icon-wrapper">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 22C13.1 22 14 21.1 14 20H10C10 21.1 10.9 22 12 22ZM18 16V11C18 7.93 16.36 5.36 13.5 4.68V4C13.5 3.17 12.83 2.5 12 2.5C11.17 2.5 10.5 3.17 10.5 4V4.68C7.63 5.36 6 7.92 6 11V16L4 18V19H20V18L18 16ZM16 17H8V11C8 8.52 9.51 6.5 12 6.5C14.49 6.5 16 8.52 16 11V17Z" />
+            </svg>
+        </div>
+        <div class="text-content">
+            <span class="title">SUNUCU DUYURUSU</span>
+            <div id="message" class="frl_alerter"></div>
+            <audio id="alert" src="alert.m4a"></audio>
+        </div>
+    </div>
+
+    <div id="auto-announcement" class="auto-announcement-ticker">
+    <div id="auto-text"></div>
+</div>
+
+    <div id="history-menu" style="display: none;">
+        <div class="history-header">
+            <h2>GEÇMİŞ DUYURULAR</h2>
+            <div class="close-btn" id="close-history">&times;</div>
+        </div>
+        <div class="history-content" id="history-list">
+        </div>
+    </div>
+
+    <div id="image-modal" style="display: none;">
+        <div class="close-btn modal-close" id="close-modal">&times;</div>
+        <img id="full-image" src="" alt="Tam Boyut Resim">
+    </div>
+
+</body>
+</html>
