@@ -40,7 +40,6 @@ $(document).ready(function() {
     document.body.style.display = "block";
 
     window.addEventListener('message', function(event) {
-        // 1. Ana Duyuru Sistemi (Pankart)
         if (event.data.type == "alert") {
             var safeMessage = escapeHtml(event.data.message);
             var processedMessage = formatMessage(safeMessage);
@@ -64,14 +63,12 @@ $(document).ready(function() {
             alertAudio(event.data.volume);
         }
 
-        // 2. Yeni Otomatik Ticker Sistemi (Kayan Yazı)
         else if (event.data.type == "auto-alert") {
     var ticker = $("#auto-announcement");
     var content = $("#auto-text");
     
     ticker.css("border-left-color", event.data.color || "#fff");
-    
-    // Küçük ve modern yapı: Üstte sender, altta mesaj
+
     content.html('<div class="sender-tag">' + escapeHtml(event.data.sender) + '</div>' + escapeHtml(event.data.message));
     
     ticker.css("display", "flex");
@@ -80,10 +77,9 @@ $(document).ready(function() {
     setTimeout(function() {
         ticker.removeClass("show");
         setTimeout(function() { ticker.css("display", "none"); }, 500);
-    }, 6000); // 6 saniye yeterli, minimal olsun
+    }, 6000);
 }
-        
-        // 3. Geçmiş Duyurular Menüsü
+
         else if (event.data.type == "showHistory") {
             var history = event.data.history;
             var html = "";
@@ -103,7 +99,6 @@ $(document).ready(function() {
         }
     });
 
-    // Modal ve Kapatma İşlemleri
     $("#close-history").click(function() {
         $("#history-menu").fadeOut(300);
         $.post(`https://${GetParentResourceName()}/closeHistory`, JSON.stringify({}));
