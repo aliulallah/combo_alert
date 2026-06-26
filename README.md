@@ -53,14 +53,14 @@ exports['combo_alert']:SendAnnouncement("Önemli duyuru", "SİSTEM", "#ffffff", 
 
 -- !!!! Dikey Kart Modunda (useTicket) Fotoğraf Atamazsınız.
 ```
-## Normal Duyuru Görünüşü
+### Normal Duyuru Görünüşü
 <img src="https://i.hizliresim.com/r51re75.png" width="800" alt="Duyuru Sistemi">
 
-## Fotoğraflı Duyuru Görünüşü
+### Fotoğraflı Duyuru Görünüşü
 <img src="https://i.hizliresim.com/9irz61j.png" width="800" alt="Duyuru Sistemi">
 
-## Dikey Kart Modu Görünüşü
+### Dikey Kart Modu Görünüşü
 <img src="https://i.hizliresim.com/9vjvewv.png" width="800" alt="Duyuru Sistemi">
 
-## Duyuru Geçmişi Görünüşü
+### Duyuru Geçmişi Görünüşü
 <img src="https://i.hizliresim.com/lopcv3d.png" width="800" alt="Duyuru Sistemi">
